@@ -1,97 +1,98 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,100:312E81&height=170&section=header&text=MILAN%20RATHOD&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=PYTHON%20DEVELOPER%20%7C%20DJANGO%20%7C%20BACKEND%20DEVELOPER&descSize=13&descAlignY=65" width="100%" alt="Milan Rathod - Python Developer" />
+<div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=220&section=header&text=MILAN%20RATHOD&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20%7C%20DJANGO%20%7C%20BACKEND%20DEVELOPER&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://github.com/Milan07xt.png" width="115" alt="Milan Rathod profile photo" />
+<a href="https://github.com/Milan07xt">
+  <img src="https://github.com/Milan07xt.png" width="135" height="135" style="border-radius:50%;" alt="Milan Rathod" />
+</a>
 
-# Hi, I'm Milan Rathod 👋
+# Hey, I'm Milan Rathod 👋
 
 ### Python Developer | Django Developer | Backend Developer
 
-Building practical web applications, REST APIs and software solutions.
+Building useful applications, powerful APIs and practical software solutions.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://milan-portfolio-website.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milan-rathod07/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Milan07xt)
+<p>
+  <a href="https://milan-portfolio-website.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/milan-rathod07/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:rathodmilan216@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Milan07xt&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 Developer Profile
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="42%" valign="top">
+```python
+class MilanRathod:
 
-### Milan Rathod
+    def __init__(self):
+        self.name = "Milan Rathod"
+        self.role = "Python & Django Developer"
+        self.location = "Gujarat, India"
+        self.education = [
+            "B.Sc. Information Technology - Graduate",
+            "M.Sc. Information Technology - Pursuing"
+        ]
 
-**Python & Django Developer**
+        self.interests = [
+            "Backend Development",
+            "REST API Development",
+            "Database Management",
+            "Artificial Intelligence"
+        ]
 
-- 📍 Gujarat, India
+    def say_hello(self):
+        return "Welcome to my GitHub profile!"
+```
+
 - 🎓 B.Sc. IT Graduate
-- 📚 M.Sc. IT Student
-- 💻 Backend Development
-- 🤖 Exploring AI & Machine Learning
-
-</td>
-<td width="58%" valign="top">
-
-### About Me
-
-I'm a B.Sc. Information Technology graduate currently pursuing M.Sc. IT.
-
-I enjoy developing practical web applications using Python and Django, building REST APIs, working with databases and exploring AI-based technologies.
-
-**Current Focus**
-- Python & Django Development
-- Django REST Framework
-- Database Management
-- Backend Application Development
-
-</td>
-</tr>
-</table>
+- 📚 Currently pursuing M.Sc. IT
+- 🐍 Passionate about Python and Django development
+- ⚙️ Interested in backend systems and REST APIs
+- 🤖 Exploring AI, Machine Learning and RAG applications
+- 🚀 Always learning and building new projects
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technical Skills
 
-**Programming & Frontend**
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,javascript" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### Backend & Frameworks
+<p>
+<img src="https://skillicons.dev/icons?i=django,react,nodejs" />
+</p>
 
-**Backend & APIs**
+### Database
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,mongodb" />
+</p>
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+### AI & Data Science
+<p>
+<img src="https://skillicons.dev/icons?i=opencv" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
 
-**Database**
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_Basic-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Data & AI**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![React](https://img.shields.io/badge/React_Basic-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js_Basic-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+### Developer Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ---
 
@@ -101,69 +102,83 @@ I enjoy developing practical web applications using Python and Django, building 
 <tr>
 <td width="50%" valign="top">
 
-### 01. Face Recognition Attendance System
+<h3>📸 Face Recognition Attendance System</h3>
 
-Attendance management application using face recognition.
+A face-recognition-based attendance management application.
 
-**Technologies:** Python · Django · OpenCV · SQLite
+**Tech Stack**
+- Python
+- Django
+- OpenCV
+- SQLite
 
-[🌐 Live Demo](https://face-detection-attendance-woad.vercel.app/home/)
-
-[💻 Source Code](https://github.com/Milan07xt/SEM-06)
+<a href="https://face-detection-attendance-woad.vercel.app/home/">🌐 Live Demo</a> ·
+<a href="https://github.com/Milan07xt/SEM-06">💻 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Gym Management System
+<h3>🏋️ Gym Management System</h3>
 
-Web application for managing gym members, plans, enquiries and equipment.
+A web application to manage gym members, plans, enquiries and equipment.
 
-**Technologies:** Python · Django · SQLite
+**Tech Stack**
+- Python
+- Django
+- SQLite
+- HTML, CSS, JavaScript
 
-[🌐 Live Demo](https://django-gym-management-system-websit-one.vercel.app/)
-
-[💻 Source Code](https://github.com/Milan07xt/Django-Gym-Management-System-Website)
+<a href="https://django-gym-management-system-websit-one.vercel.app/">🌐 Live Demo</a> ·
+<a href="https://github.com/Milan07xt/Django-Gym-Management-System-Website">💻 Source Code</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 03. Hotel Website
+<h3>🏨 Hotel Website</h3>
 
-Responsive hotel website with registration and booking functionality.
+A responsive hotel website with registration and booking functionality.
 
-**Technologies:** HTML · CSS · JavaScript
+**Tech Stack**
+- HTML
+- CSS
+- JavaScript
 
-[🌐 Live Demo](https://hotel-website-project-kappa.vercel.app/)
-
-[💻 Source Code](https://github.com/Milan07xt/Hotel-Website-Project)
+<a href="https://hotel-website-project-kappa.vercel.app/">🌐 Live Demo</a> ·
+<a href="https://github.com/Milan07xt/Hotel-Website-Project">💻 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 04. AI Career Assistant
+<h3>🤖 AI Career Assistant</h3>
 
-AI-based application designed to support career guidance.
+An AI-powered application designed to support career guidance and exploration.
 
-**Technologies:** AI · Web Development
+**Tech Stack**
+- AI
+- Web Development
 
-[🌐 Live Demo](https://ai-career-assistant-blush.vercel.app/dashboard/landing/)
+<a href="https://ai-career-assistant-blush.vercel.app/dashboard/landing/">🌐 Live Demo</a>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
-### 05. Textbook RAG Assistant
+<h3>📚 Textbook RAG Assistant</h3>
 
-Textbook question-answering application using Retrieval-Augmented Generation.
+A textbook question-answering application based on Retrieval-Augmented Generation.
 
-**Technologies:** Python · RAG · AI
+**Tech Stack**
+- Python
+- RAG
+- AI
 
-[🌐 Live Demo](https://textbook-rag-assistant.vercel.app/)
-
-[💻 Source Code](https://github.com/Milan07xt/Textbook-RAG-Assistant)
+<a href="https://textbook-rag-assistant.vercel.app/">🌐 Live Demo</a> ·
+<a href="https://github.com/Milan07xt/Textbook-RAG-Assistant">💻 Source Code</a>
 
 </td>
 </tr>
@@ -174,55 +189,60 @@ Textbook question-answering application using Retrieval-Augmented Generation.
 ## 💼 Experience
 
 ### Python Developer Intern — Sysslan IT Solutions
-
 - Virtual Python Developer Internship
 - Domain: Python Development
 - Duration: 06 June 2026 – 06 July 2026
 
 ### Python Developer Training — Nityam Webtech, Rajkot
-
 - Offline Python development training
 - Practical development experience
-- Paid internship experience
+- Python development and hands-on learning
 
 ---
 
 ## 🎓 Education
 
 | Qualification | Institution | Status |
-|---|---|---|
+|:---|:---|:---|
 | M.Sc. Information Technology | Dr. Babasaheb Ambedkar Open University | Pursuing |
 | B.Sc. Information Technology | Noble University, Junagadh | Graduated |
 
 ---
 
-
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="./profile/stats.svg" alt="Milan's GitHub Statistics" height="180" />
+<a href="https://github.com/Milan07xt">
+  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img src="./profile/top-langs.svg" alt="Most Used Languages" height="180" />
+<a href="https://github.com/Milan07xt?tab=stars">
+  <img src="https://img.shields.io/badge/My%20Starred%20Projects-FFC107?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
-
-<p align="center">
-  <a href="https://github.com/Milan07xt">
-    <img src="https://img.shields.io/badge/GitHub-Milan07xt-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced Python and Django
-- Django REST Framework
-- Database Design and API Development
-- AI and Machine Learning Fundamentals
-- Software Development Best Practices
+- Advanced Python Programming
+- Django & Django REST Framework
+- REST API Development
+- Database Design and Optimization
+- AI & Machine Learning Fundamentals
+- Retrieval-Augmented Generation (RAG)
+
+---
+
+## 🎯 My Developer Goals
+
+- Build production-ready Django applications.
+- Improve backend architecture and API development.
+- Explore AI-powered applications.
+- Contribute to open-source projects.
+- Collaborate with developers and technology teams.
 
 ---
 
@@ -230,16 +250,27 @@ Textbook question-answering application using Retrieval-Augmented Generation.
 
 <div align="center">
 
-I'm interested in Python/Django development opportunities, collaboration and learning new technologies.
+### Have an idea or opportunity? Let's connect!
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://milan-portfolio-website.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milan-rathod07/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Milan07xt)
+<a href="https://milan-portfolio-website.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/milan-rathod07/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Milan07xt">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:rathodmilan216@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-**Email:** [rathodmilan216@gmail.com](mailto:rathodmilan216@gmail.com)
+**Email:** rathodmilan216@gmail.com
 
 <br/>
 
-*Code • Learn • Build • Grow*
+*Code • Learn • Build • Innovate*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0D1117&height=110&section=footer" width="100%" />
 
 </div>
