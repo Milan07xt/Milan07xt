@@ -196,17 +196,22 @@ Textbook question-answering application using Retrieval-Augmented Generation.
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Milan07xt&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF" alt="Milan's GitHub Statistics" height="165" />
+<img src="./profile/stats.svg" alt="Milan's GitHub Statistics" height="180" />
 
-<img src="https://streak-stats.demolab.com/?user=Milan07xt&theme=dark&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="Milan's GitHub Streak" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milan07xt&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" alt="Most Used Languages" height="165" />
+<img src="./profile/top-langs.svg" alt="Most Used Languages" height="180" />
 
 </div>
+
+<p align="center">
+  <a href="https://github.com/Milan07xt">
+    <img src="https://img.shields.io/badge/GitHub-Milan07xt-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 
 ---
