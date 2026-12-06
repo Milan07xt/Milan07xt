@@ -33,13 +33,13 @@ Building useful applications, powerful APIs and practical software solutions.
 
 ## 👨‍💻 About Me
 
-```python
 class MilanRathod:
 
     def __init__(self):
         self.name = "Milan Rathod"
         self.role = "Python & Django Developer"
         self.location = "Gujarat, India"
+
         self.education = [
             "B.Sc. Information Technology - Graduate",
             "M.Sc. Information Technology - Pursuing"
@@ -54,6 +54,11 @@ class MilanRathod:
 
     def say_hello(self):
         return "Welcome to my GitHub profile!"
+
+
+# Create your profile
+milan = MilanRathod()
+print(milan.say_hello())
 ```
 
 - 🎓 B.Sc. IT Graduate
